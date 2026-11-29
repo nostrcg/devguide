@@ -109,10 +109,10 @@ nak fetch -k 0 npub1xtscya34g58tk0z605fvr788k263gsu6cy9x0mhnm87echrgufzsevkk5s \
 
 ### Full-text search (NIP-50)
 
-Only relays that list `50` in `supported_nips` support search. `wss://search.nos.today` did in October 2026:
+Only relays that list `50` in `supported_nips` support search. `wss://search.nos.today` and `wss://relay.ditto.pub` did in November 2026:
 
 ```bash
-nak req -k 1 --search bitcoin -l 5 wss://search.nos.today | jq -r .content
+nak req -k 1 --search bitcoin -l 5 wss://search.nos.today wss://relay.ditto.pub | jq -r .content
 ```
 
 ### Count (NIP-45)
